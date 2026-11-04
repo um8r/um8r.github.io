@@ -7,6 +7,53 @@ const GH = 'https://github.com/um8r/';
 /* category keys: agents | fullstack | ml | mobile */
 window.PROJECTS = [
   {
+    id: 'pakca',
+    title: 'Pak CA — Certification Portal',
+    tagline: 'ISO certification body website with client portal & certificate verification',
+    category: ['fullstack'],
+    icon: 'bi-patch-check-fill',
+    accent: 'purple',
+    featured: true,
+    year: '2026',
+    summary: 'Official website and certification platform for Pakistan Conformity Assessment (Pak CA), an independent ISO certification body in Islamabad. I designed and built it end to end: the public site, a 29-service certification catalogue, an online application flow and a public certificate register.',
+    features: [
+      'Certification catalogue of 29 services — ISO 9001, 14001, 45001, 22000, 27001, 13485 and more, plus HACCP, GMP, Halal and CE marking',
+      'Client portal for online applications, document upload and live status tracking',
+      'Public certificate register with QR-code and certificate-number verification',
+      'Six-step "How it works" process, FAQ and training course pages (awareness, internal auditor, lead auditor)',
+      'Automated renewal reminders at 90, 30 and 7 days before expiry',
+      'Sign-in / account creation, WhatsApp click-to-chat, SEO and Open Graph metadata',
+      'Responsive custom design with PNAC, IAF and UKAS accreditation branding'
+    ],
+    stack: ['HTML / CSS', 'JavaScript', 'Responsive UI', 'SEO', 'QR Verification', 'Client Portal'],
+    live: 'https://pakca.pk/',
+    liveLabel: 'Visit Website',
+    clickable: true
+  },
+  {
+    id: 'labtech',
+    title: 'AA Labtech',
+    tagline: 'Calibration & laboratory solutions company website',
+    category: ['fullstack'],
+    icon: 'bi-thermometer-half',
+    accent: 'cyan',
+    featured: true,
+    year: '2026',
+    summary: 'Corporate website for AA Labtech (Private) Limited, a calibration and lab-equipment company in Multan. I built and launched the site that presents its accredited calibration services, equipment supply and industries served, and turns visitors into quote requests.',
+    features: [
+      'WordPress + Elementor build with a clean blue, trust-focused brand look',
+      'Calibration service pages — pressure, volume, dimension and temperature — each with its own detail page',
+      'Equipment supply & lab setup section: analytical, medical lab and testing instruments',
+      'Product categories for water, juice, cosmetics, fertilizer and seed labs',
+      '"Get A Quote" call-to-action, industries-served section and contact details',
+      'Responsive layout, Google Fonts and social / footer links'
+    ],
+    stack: ['WordPress', 'Elementor', 'Responsive UI', 'Google Fonts', 'Lead Capture'],
+    live: 'https://labtech.pk/',
+    liveLabel: 'Visit Website',
+    clickable: true
+  },
+  {
     id: 'agentflow',
     title: 'AgentFlow AI',
     tagline: 'Multi-agent AI workspace orchestrated with LangGraph',

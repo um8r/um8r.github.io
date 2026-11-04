@@ -14,7 +14,7 @@
      HERO_PROJECT gets the big bento tile.
      PINNED follow it, the rest keep data.js order. */
   const HERO_PROJECT = 'hiremind';
-  const PINNED = ['agentflow', 'leadgen', 'projectpilot'];
+  const PINNED = ['pakca', 'labtech', 'agentflow', 'leadgen', 'projectpilot'];
 
   /* ---------- Toast ---------- */
   let toastTimer;
@@ -32,8 +32,8 @@
 
   const links = p => `
     <div class="p-links">
-      <a href="${esc(p.repo)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
-      ${p.live ? `<a class="live" href="${esc(p.live)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>` : ''}
+      ${p.repo ? `<a href="${esc(p.repo)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>` : ''}
+      ${p.live ? `<a class="live" href="${esc(p.live)}" target="_blank" rel="noopener"><i class="bi ${p.liveLabel ? 'bi-globe2' : 'bi-box-arrow-up-right'}"></i> ${esc(p.liveLabel || 'Live Demo')}</a>` : ''}
       <button type="button" data-open="${p.id}"><i class="bi bi-arrows-angle-expand"></i> Details</button>
     </div>`;
 
@@ -48,10 +48,10 @@
     const isHero = p.id === HERO_PROJECT;
     const size = isHero ? 'span-8 featured' : p.wide ? 'span-12 wide' : 'span-4';
     return `
-    <article class="card project ${size} reveal" data-cat="${p.category.join(' ')}">
+    <article class="card project ${size} reveal${p.clickable ? ' clickable' : ''}" data-cat="${p.category.join(' ')}"${p.clickable && p.live ? ` data-href="${esc(p.live)}"` : ''}>
       <div class="p-top"><div class="icon"><i class="bi ${esc(p.icon)}"></i></div>${flags(p)}</div>
       <p class="label">${p.category.map(c => CAT_LABEL[c]).join(' · ')} · ${esc(p.year)}</p>
-      <h3>${esc(p.title)}</h3>
+      <h3>${p.clickable && p.live ? `<a class="card-link" href="${esc(p.live)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
       <p class="p-tagline">${esc(p.tagline)}</p>
       <p class="p-summary">${esc(p.summary)}</p>
       ${isHero ? `<ul class="p-features">${p.features.slice(0, 4).map(f => `<li><i class="bi bi-check2"></i><span>${esc(f)}</span></li>`).join('')}</ul>` : ''}
@@ -92,14 +92,16 @@
       ${badges(p.stack, 99)}
       ${p.related ? `<h4>RELATED REPOSITORIES</h4><div class="p-links">${p.related.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> ${esc(n)}</a>`).join('')}</div>` : ''}
       <div class="modal-actions">
-        <a class="btn btn-primary" href="${esc(p.repo)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a>
-        ${p.live ? `<a class="btn btn-ghost" href="${esc(p.live)}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>` : ''}
+        ${p.repo ? `<a class="btn btn-primary" href="${esc(p.repo)}" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a>` : ''}
+        ${p.live ? `<a class="btn ${p.repo ? 'btn-ghost' : 'btn-primary'}" href="${esc(p.live)}" target="_blank" rel="noopener"><i class="bi ${p.liveLabel ? 'bi-globe2' : 'bi-box-arrow-up-right'}"></i> ${esc(p.liveLabel || 'Live Demo')}</a>` : ''}
       </div>`;
     if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open', '');
   };
   const closeModal = () => (modal.close ? modal.close() : modal.removeAttribute('open'));
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-open]'); if (b) openProject(b.dataset.open);
+    const cc = e.target.closest('.project[data-href]');
+    if (cc && !b && !e.target.closest('a, button')) window.open(cc.dataset.href, '_blank', 'noopener');
     if (e.target.closest('[data-close]')) closeModal();
   });
   modal?.addEventListener('click', e => { if (e.target === modal) closeModal(); }); // click on backdrop
