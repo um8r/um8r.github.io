@@ -47,8 +47,10 @@
   const cardHTML = p => {
     const isHero = p.id === HERO_PROJECT;
     const size = isHero ? 'span-8 featured' : p.wide ? 'span-12 wide' : 'span-4';
+    const imgHTML = p.image ? `<div class="p-thumb"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>` : '';
     return `
     <article class="card project ${size} reveal${p.clickable ? ' clickable' : ''}" data-cat="${p.category.join(' ')}"${p.clickable && p.live ? ` data-href="${esc(p.live)}"` : ''}>
+      ${imgHTML}
       <div class="p-top"><div class="icon"><i class="bi ${esc(p.icon)}"></i></div>${flags(p)}</div>
       <p class="label">${p.category.map(c => CAT_LABEL[c]).join(' · ')} · ${esc(p.year)}</p>
       <h3>${p.clickable && p.live ? `<a class="card-link" href="${esc(p.live)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>

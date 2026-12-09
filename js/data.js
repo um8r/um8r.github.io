@@ -8,6 +8,7 @@ const GH = 'https://github.com/um8r/';
 window.PROJECTS = [
   {
     id: 'umardeals',
+    image: 'images/projects/umardeals.jpg',
     title: 'Umar Deals Pakistan',
     tagline: 'Full-featured e-commerce store with 50+ categories, cart & WhatsApp checkout',
     category: ['fullstack'],
@@ -34,6 +35,7 @@ window.PROJECTS = [
   },
   {
     id: 'pakpcs',
+    image: 'images/projects/pakpcs.jpg',
     title: 'PakPCS — Panasonic Communication Solutions',
     tagline: 'Business telecom, CCTV & security systems company website with quick-quote flow',
     category: ['fullstack'],
@@ -59,6 +61,7 @@ window.PROJECTS = [
   },
   {
     id: 'pakca',
+    image: 'images/projects/pakca.jpg',
     title: 'Pak CA — Certification Portal',
     tagline: 'ISO certification body website with client portal & certificate verification',
     category: ['fullstack'],
@@ -83,6 +86,7 @@ window.PROJECTS = [
   },
   {
     id: 'labtech',
+    image: 'images/projects/labtech.jpg',
     title: 'AA Labtech',
     tagline: 'Calibration & laboratory solutions company website',
     category: ['fullstack'],
@@ -106,6 +110,7 @@ window.PROJECTS = [
   },
   {
     id: 'agentflow',
+    image: 'images/projects/agentflow.jpg',
     title: 'AgentFlow AI',
     tagline: 'Multi-agent AI workspace orchestrated with LangGraph',
     category: ['agents'],
@@ -127,6 +132,7 @@ window.PROJECTS = [
   },
   {
     id: 'leadgen',
+    image: 'images/projects/leadgen.jpg',
     title: 'LeadGenAI',
     tagline: 'AI-powered B2B lead generation & outreach automation',
     category: ['agents', 'fullstack'],
@@ -148,6 +154,7 @@ window.PROJECTS = [
   },
   {
     id: 'projectpilot',
+    image: 'images/projects/projectpilot.jpg',
     title: 'ProjectPilot AI',
     tagline: 'An autonomous AI project manager for engineering teams',
     category: ['agents', 'fullstack'],
@@ -169,6 +176,7 @@ window.PROJECTS = [
   },
   {
     id: 'mindpower',
+    image: 'images/projects/mindpower.jpg',
     title: 'MindPower AI',
     tagline: 'AI-assisted therapy & wellness platform',
     category: ['mobile', 'agents'],
@@ -188,6 +196,7 @@ window.PROJECTS = [
   },
   {
     id: 'docflow',
+    image: 'images/projects/docflow.jpg',
     title: 'DocFlow',
     tagline: 'AI-native collaborative document workspace',
     category: ['fullstack'],
@@ -208,6 +217,7 @@ window.PROJECTS = [
   },
   {
     id: 'invoicehub',
+    image: 'images/projects/invoicehub.jpg',
     title: 'InvoiceHub AI',
     tagline: 'AI invoice & receipt data-extraction pipeline',
     category: ['agents', 'fullstack'],
@@ -227,6 +237,7 @@ window.PROJECTS = [
   },
   {
     id: 'kashmirai',
+    image: 'images/projects/kashmirai.jpg',
     title: 'KashmirAI Tourism',
     tagline: 'Smart tourism assistant for Azad Kashmir',
     category: ['agents'],
@@ -246,6 +257,7 @@ window.PROJECTS = [
   },
   {
     id: 'hiremind',
+    image: 'images/projects/hiremind.jpg',
     title: 'HireMind AI',
     tagline: 'AI-powered candidate interviews & assessment',
     category: ['agents'],
@@ -264,6 +276,7 @@ window.PROJECTS = [
   },
   {
     id: 'volley',
+    image: 'images/projects/volley.jpg',
     title: 'Volley Coach AI',
     tagline: 'AI volleyball spike & tactics analyzer',
     category: ['agents', 'fullstack'],
@@ -283,6 +296,7 @@ window.PROJECTS = [
   },
   {
     id: 'jobhub',
+    image: 'images/projects/jobhub.jpg',
     title: 'JobHub',
     tagline: 'Full-stack job portal for candidates & employers',
     category: ['fullstack'],
@@ -301,6 +315,7 @@ window.PROJECTS = [
   },
   {
     id: 'fraudguard',
+    image: 'images/projects/fraudguard.jpg',
     title: 'FraudGuard AI',
     tagline: 'Credit-card fraud detection with machine learning',
     category: ['ml'],
@@ -320,6 +335,7 @@ window.PROJECTS = [
   },
   {
     id: 'student',
+    image: 'images/projects/student.jpg',
     title: 'Student Performance Analysis',
     tagline: 'Interactive data-analysis dashboard',
     category: ['ml'],
@@ -339,6 +355,7 @@ window.PROJECTS = [
   },
   {
     id: 'bridgeit',
+    image: 'images/projects/bridgeit.jpg',
     title: 'BridgeIt — Final Year Project',
     tagline: 'University–industry collaboration platform',
     category: ['fullstack'],
