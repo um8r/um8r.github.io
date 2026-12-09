@@ -14,7 +14,7 @@
      HERO_PROJECT gets the big bento tile.
      PINNED follow it, the rest keep data.js order. */
   const HERO_PROJECT = 'hiremind';
-  const PINNED = ['pakca', 'labtech', 'agentflow', 'leadgen', 'projectpilot'];
+  const PINNED = ['pakpcs', 'pakca', 'labtech', 'agentflow', 'leadgen', 'projectpilot'];
 
   /* ---------- Toast ---------- */
   let toastTimer;

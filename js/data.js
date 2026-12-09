@@ -7,6 +7,31 @@ const GH = 'https://github.com/um8r/';
 /* category keys: agents | fullstack | ml | mobile */
 window.PROJECTS = [
   {
+    id: 'pakpcs',
+    title: 'PakPCS — Panasonic Communication Solutions',
+    tagline: 'Business telecom, CCTV & security systems company website with quick-quote flow',
+    category: ['fullstack'],
+    icon: 'bi-telephone-fill',
+    accent: 'cyan',
+    featured: true,
+    year: '2026',
+    summary: 'Corporate website for Panasonic Communication Solution (PCS), Islamabad — a dealer and installer of office communication, CCTV, biometric attendance and networking systems. I designed and built the full WordPress site with a custom theme, service catalogue, quick-quote form and bilingual Urdu support.',
+    features: [
+      'Custom WordPress theme (pcs-theme) built from scratch',
+      'Quick-quote form routed through WhatsApp with service type and office size fields',
+      'Service catalogue: PABX telephone exchanges, IP phones, CCTV, biometric attendance, structured cabling, UPS and more',
+      'Buying guides for PABX and CCTV to help customers choose the right system',
+      'Bilingual support with Urdu language toggle',
+      'Click-to-call and WhatsApp links throughout for instant contact',
+      'Brand showcase: Panasonic, Hikvision, Dahua, ZKTeco, Grandstream, Yealink, TP-Link, Cisco, Ubiquiti',
+      'Service-visit request form for existing system maintenance'
+    ],
+    stack: ['WordPress', 'Custom Theme', 'PHP', 'Responsive UI', 'WhatsApp API', 'SEO'],
+    live: 'https://pakpcs.com/',
+    liveLabel: 'Visit Website',
+    clickable: true
+  },
+  {
     id: 'pakca',
     title: 'Pak CA — Certification Portal',
     tagline: 'ISO certification body website with client portal & certificate verification',
