@@ -7,6 +7,32 @@ const GH = 'https://github.com/um8r/';
 /* category keys: agents | fullstack | ml | mobile */
 window.PROJECTS = [
   {
+    id: 'umardeals',
+    title: 'Umar Deals Pakistan',
+    tagline: 'Full-featured e-commerce store with 50+ categories, cart & WhatsApp checkout',
+    category: ['fullstack'],
+    icon: 'bi-shop',
+    accent: 'pink',
+    featured: true,
+    year: '2026',
+    summary: 'An online store selling clothing, winter wear, kids items, handbags, kitchen & home products, electronics and accessories — all in one place. Built with cash-on-delivery checkout, WhatsApp order confirmation and nationwide delivery across Pakistan.',
+    features: [
+      'Product catalogue with 50+ categories: clothing, winter wear, electronics, kitchenware, cosmetics, jewellery and more',
+      'Smart product filters: category, price range, colour/design, size and sorting (newest, price low-high)',
+      'Shopping cart with WhatsApp order confirmation — no advance payment, cash on delivery only',
+      'Bilingual support with Urdu language option',
+      'Buying guides section with 15+ articles on prices and product types',
+      'Customer reviews with photo submissions via WhatsApp',
+      'How-to-order guide, security notice and return policy (7-day returns)',
+      'AI-powered support chat widget (Umar Deals Assistant)'
+    ],
+    stack: ['HTML / CSS', 'JavaScript', 'Cloudflare Pages', 'WhatsApp API', 'Responsive UI', 'SEO'],
+    live: 'https://umar-deals.pages.dev',
+    liveLabel: 'Visit Store',
+    repo: GH + 'umar-deals',
+    clickable: true
+  },
+  {
     id: 'pakpcs',
     title: 'PakPCS — Panasonic Communication Solutions',
     tagline: 'Business telecom, CCTV & security systems company website with quick-quote flow',
