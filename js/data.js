@@ -8,7 +8,7 @@ const GH = 'https://github.com/um8r/';
 window.PROJECTS = [
   {
     id: 'umardeals',
-    image: 'images/projects/umardeals.jpg',
+    image: 'images/projects/umardeals.png',
     title: 'Umar Deals Pakistan',
     tagline: 'Full-featured e-commerce store with 50+ categories, cart & WhatsApp checkout',
     category: ['fullstack'],
@@ -35,7 +35,7 @@ window.PROJECTS = [
   },
   {
     id: 'pakpcs',
-    image: 'images/projects/pakpcs.jpg',
+    image: 'images/projects/pakpcs.png',
     title: 'PakPCS — Panasonic Communication Solutions',
     tagline: 'Business telecom, CCTV & security systems company website with quick-quote flow',
     category: ['fullstack'],
@@ -61,7 +61,7 @@ window.PROJECTS = [
   },
   {
     id: 'pakca',
-    image: 'images/projects/pakca.jpg',
+    image: 'images/projects/pakca.png',
     title: 'Pak CA — Certification Portal',
     tagline: 'ISO certification body website with client portal & certificate verification',
     category: ['fullstack'],
@@ -86,7 +86,7 @@ window.PROJECTS = [
   },
   {
     id: 'labtech',
-    image: 'images/projects/labtech.jpg',
+    image: 'images/projects/labtech.png',
     title: 'AA Labtech',
     tagline: 'Calibration & laboratory solutions company website',
     category: ['fullstack'],
